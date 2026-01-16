@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.pyc
+venv/
+env/
+ENV/
+
+# Output directories
+output/
+skeleton_animation/
+AAP/
+AAP_3d/
+AAP_fixed/
+AAP_final/
+FINAL_*/
+HALLO_*/
+
+# Visualization outputs
+*.gif
+*_grid.png
+*_highres.png
+
+# Test files
+test_*.py
+scratch_*.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
